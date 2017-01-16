@@ -54,33 +54,37 @@ These are not done yet:
     PARAMS:
         path = json describing path to be merged into graph:
                 [
+                    "left_to_right",  //or right_to_left
                     {
                         "label" : ["Person"],
-                        {
-                            "name" : "asdasdasd",
-                            "prop2" : "qweqwe",
-                            "prop3" : "qweqwe",
-                            "prop4" : "qweqwe",
-                        }
-                    },
-                    {
-                        "type" : "is_the_whatever_of",
-                        {
-                            "name" : "asdasdasd",
-                            "prop2" : "qweqwe",
-                            "prop3" : "qweqwe",
-                            "prop4" : "qweqwe",
-                        }
-                    }.
-                    [
-                        {
-                            "label" : ["City"],
+                        "props" :
                             {
                                 "name" : "asdasdasd",
                                 "prop2" : "qweqwe",
                                 "prop3" : "qweqwe",
                                 "prop4" : "qweqwe",
                             }
+                    },
+                    {
+                        "type" : "is_the_whatever_of",
+                        "props" :
+                            {
+                                "name" : "asdasdasd",
+                                "prop2" : "qweqwe",
+                                "prop3" : "qweqwe",
+                                "prop4" : "qweqwe",
+                            }
+                    }.
+                    [
+                        {
+                            "label" : ["City"],
+                            "props" :
+                                {
+                                    "name" : "asdasdasd",
+                                    "prop2" : "qweqwe",
+                                    "prop3" : "qweqwe",
+                                    "prop4" : "qweqwe",
+                                }
                         },
                         {
                             ...
