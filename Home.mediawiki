@@ -4,6 +4,7 @@ Welcome to the graphass wiki!
 API CALLS:
 
 These are done:
+
 /linktypes
     PARAMS: nothing
     RETURNS:
@@ -23,6 +24,7 @@ These are done:
 
 
 These are not done yet:
+
 /node_names (for autocomplete, maybe other stuff)
     PARAMS:
         label_list = ["labelname1","labelname2"] -- since nodes can have 0, 1, or many labels, send over a blank array in json for none, etc
@@ -61,7 +63,6 @@ These are not done yet:
                             "prop4" : "qweqwe",
                         }
                     },
-
                     {
                         "type" : "is_the_whatever_of",
                         {
@@ -71,7 +72,6 @@ These are not done yet:
                             "prop4" : "qweqwe",
                         }
                     }.
-
                     [
                         {
                             "label" : ["City"],
